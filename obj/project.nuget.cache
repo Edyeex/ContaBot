@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "9iTI+/jjITc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\android\\Desktop\\Contabot\\Contabot.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\android\\.nuget\\packages\\selenium.webdriver\\4.39.0\\selenium.webdriver.4.39.0.nupkg.sha512",
+    "C:\\Users\\android\\.nuget\\packages\\selenium.webdriver.chromedriver\\143.0.7499.16900\\selenium.webdriver.chromedriver.143.0.7499.16900.nupkg.sha512"
+  ],
+  "logs": []
+}
